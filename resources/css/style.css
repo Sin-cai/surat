@@ -1,0 +1,48 @@
+/* styles.css *//* styles.css */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.backgroundq{
+    background: none;
+}
+.btn-circle {
+    width:   50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 1vh;
+    padding: 10px;
+    
+    border-radius: 50%;
+    border: solid green;
+}
+
+.btn-circle img{
+    
+    width: 100%;
+    border-radius: 50%;
+}
+
+.notif{
+    height: 20vh; /* Ensure the parent div has a defined height */
+    width: 100%;
+    padding: 3vh 1vh;
+}
+.notif h4{
+    font-weight: 50;
+}
+.naviconq{
+    font-size: 25px;
+    stroke-width: 8;
+}
+
+.notif .text{
+    text-align: center;
+    width: 100%;
+}
+.dropdown-toggle::after {
+    display: none; /* Menghilangkan panah pada dropdown */
+}

@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.navbar {
+  background-color: #386641;
+  z-index: 1000;
+  font-weight: 100;
+  font-family: "Balsamiq Sans", sans-serif;
+}
+
+.navbar img {
+  width: 160px;
+}
+
+.link {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.link ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  color: #b8b09d;
+  margin-top: 18px;
+}
+
+.link ul li {
+  line-height: 0;
+}
+
+.link ul li:hover {
+  color: #F2E8CF
+}
+
+.link ul .active {
+  font-weight: 600;
+  color: #F2E8CF;
+}
+
+.navbar-top {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.navbar-bottom {
+  display: none;
+}
+
+li {
+  text-align: center;
+  line-height: 15px;
+}
+
+.navbar-bottom a {
+  font-size: 10px;
+}
+
+.navbar-bottom li i {
+  font-size: 25px;
+}
+
+@media (max-width: 768px) {
+  .navbar-top .link {
+    display: none; /* Sembunyikan tautan navbar atas di mobile */
+  }
+
+  .navbar img {
+    width: 120px;
+  }
+
+  .navbar-bottom {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .navbar-bottom .navbar-nav {
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
+
+.melon img {
+  margin-top: 15vh;
+  width: 40%;
+}
+
+@media (max-width: 720px) {
+  .melon img { 
+    width: 90%;
+    margin-top: 10vh;
+  }
+}

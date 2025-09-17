@@ -1,0 +1,163 @@
+/* styles.css *//* styles.css */
+
+@font-face {
+    font-family: 'aganist';
+    src: url('../font/aganis/against\ regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'monica';
+    src: url('../font/monica/Monicha.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ptserif';
+    src: url('../font/pt serif/PTSerif-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body{
+    font-family: ptserif;
+}
+.btn-circle {
+    width:   50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 1vh;
+    padding: 10px;
+    
+    border-radius: 50%;
+    border: solid green;
+}
+
+.btn-circle img{
+    width: 100%;
+    border-radius: 50%;
+}
+.naviconq{
+    font-size: 25px;
+    stroke-width: 8;
+}
+.notif{
+    width: 30vh;
+}
+.notif{
+    max-height: 200px; /* Batasan tinggi maksimum untuk dropdown */
+    overflow-y: auto; /* Mengaktifkan scrollbar vertikal jika konten lebih panjang */
+}
+.notif .text a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #ddd; /* Garis pemisah antara setiap pesan notifikasi */
+}
+
+.notif .text a:last-child {
+    border-bottom: none; /* Hapus garis pemisah pada elemen terakhir */
+}
+
+.dropdown-toggle::after {
+    display: none; /* Menghilangkan panah pada dropdown */
+}
+
+
+        .chat {
+            display: flex;
+            align-items: center;
+            padding: 5px;
+            color: black;
+            width: 100%;
+            border-bottom: 1px solid;
+        }
+        .profile-picture {
+            width: 40px;
+            height: 40px;
+            background: gray;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .message-content {
+            display: flex;
+            flex-direction: column;
+        }
+        .username {
+            font-weight: bold;
+        }
+        .time {
+            font-size: 0.8em;
+            color: #aaa;
+        }
+        .text-container {
+            width: 200px; 
+            height: 20px; 
+            overflow: hidden; 
+            white-space: nowrap; 
+            text-overflow: ellipsis; 
+            /* border: 1px solid #000; */
+        }
+        
+.content img{
+    background: black;
+}
+.content h1{
+    font-family: ptserif;
+    font-size: 10vh;
+    color: green;   
+}
+.content h1 .spcq{
+    letter-spacing: 5vh;
+}
+
+.content .logo p{
+    font-size: 25px;
+    letter-spacing: 0.2vh;
+    font-family: ptserif;
+}
+.content .logo p .bold{
+    font-weight: 600;
+    letter-spacing: -0.5vh;
+    color: black;
+}
+
+
+
+@media (max-width:768px){
+    .notif{
+        width: 100%;
+    }
+    .content h1 .spcq{
+        letter-spacing: 3vh;
+    }
+    .content .logo p{
+        font-size: 16px;
+        font-family: ptserif;
+        letter-spacing: -0.02vh;
+    }
+    .content .logo p .bold{
+        letter-spacing: -0.55vh;
+        font-weight: 600;
+    }
+}
+
+
+
+/* masuk and keluar anjayyyyyyyyyy */
+.container .form{
+    margin-top: -5vh;
+}   
+.container .button{
+    background-color: rgb(0, 143, 0);
+    color: white;
+}
+.container .button:hover{
+    background-color: rgb(12, 168, 12);
+}

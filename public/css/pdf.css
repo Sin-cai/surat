@@ -1,0 +1,43 @@
+center h5{
+    font-size: 16px;
+    margin-top: 5px;
+}
+center p{
+    margin-top: -20px;
+}
+p{
+    line-height: 25px;
+    font-size: 16px;
+}
+.keterangan{
+    margin-top: -10px;
+}
+
+.isi{
+    margin-top: 20px;
+}
+.keterangan p{
+    margin: 0;
+}
+.isi p{
+    margin: 0;
+}
+.form{
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.pengesah{
+    margin-left: 50%;
+    margin-top: 50px;
+}
+.penutup{
+    margin-top: 10px;
+}
+.footer{
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+}
+.footer p{
+    font-size: 15px;
+}

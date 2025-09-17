@@ -1,0 +1,6 @@
+@font-face {
+    font-family: 'philosopher'; /* Nama yang akan digunakan dalam CSS */
+    src: url('../font/philosopher/Philosopher-Bold.ttf') format('truetype'); /* Path ke file .ttf */
+    font-weight: 800; /* Berat font, misalnya normal, bold, dll. */
+    font-style: normal; /* Gaya font, misalnya normal, italic, dll. */
+}

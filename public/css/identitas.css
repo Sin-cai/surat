@@ -1,0 +1,87 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f8f4; /* Warna latar belakang hijau muda */
+    color: #333; /* Warna teks */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    background-color: white; /* Warna latar belakang form */
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Bayangan untuk kedalaman */
+    padding: 30px;
+    width: 400px;
+    transition: all 0.3s ease;
+}
+
+h2 {
+    text-align: center;
+    color: #4caf50; /* Warna hijau untuk judul */
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #4caf50; /* Warna hijau untuk label */
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #4caf50; /* Border hijau untuk dropdown */
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+select:focus {
+    border-color: #388e3c; /* Warna hijau lebih gelap saat fokus */
+    outline: none;
+    box-shadow: 0 0 5px rgba(56, 142, 60, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50; /* Warna hijau untuk tombol */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #388e3c; /* Warna lebih gelap saat hover */
+}
+
+.success-message {
+    background-color: #dff0d8; /* Warna latar belakang untuk pesan sukses */
+    color: #3c763d; /* Warna teks untuk pesan sukses */
+    padding: 10px;
+    border: 1px solid #d6e9c6; /* Border untuk pesan sukses */
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.error-message {
+    color: #a94442; /* Warna merah untuk pesan error */
+    font-size: 14px;
+    margin-top: 5px;
+}

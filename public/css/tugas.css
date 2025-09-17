@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body {
+    font-family: sans-serif;  
+    padding-bottom: 10vh;  
+}
+.container{
+    border: solid 1px;
+    height: auto;
+    width: 100vh;
+    margin-top: 10vh;
+    padding-bottom: 5vh;
+}
+header{
+    display: flex;
+    width: 90%;
+    margin-top: 2vh;
+}
+.judul{
+    margin-top: 3.5vh;
+}
+.judul h3{
+    font-weight: 700;
+    font-size: 2vh;
+}
+p{
+    font-size: 1.8vh;
+    margin-top: -5px;
+    line-height: 2.8vh;
+}
+.judul input, .deskripsi-template input{
+    border-radius: 0.4vh;
+    border: solid 2px gray;
+}
+.deskripsi-template .tahun{
+    width: 5.5vh;
+}
+.deskripsi-template{
+    width: 80%;
+    text-align: justify;
+    margin-top: 3.5vh;
+}
+
+.form {
+    width: 80%; /* Lebar form */
+    padding-left: 8%; /* Padding kiri */
+    margin: 20px auto; /* Tengah form di halaman */
+}
+
+.form-surat {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.form-surat p {
+    margin: 0;
+    min-width: 150px; /* Lebar minimum untuk label */
+}
+
+textarea, input[type="date"] {
+    flex-grow: 1;
+    padding: 8px;
+    border-radius: 4px;
+    border: black solid 1px;
+    font-size: 1.8vh;
+    background-color: #ffffff; /* Warna background input */
+    color: #181818; /* Warna teks input */
+}
+
+textarea::placeholder, input::placeholder {
+    color: #000000; /* Placeholder color */
+}
+
+textarea {
+    resize: none; /* Tidak bisa di-resize */
+}
+
+.date {
+    display: flex;
+    align-items: center;
+}
+
+.date input[type="date"] {
+    width: 40%; /* Lebar date input */
+    margin: 0 10px;
+}
+
+.date span {
+    white-space: nowrap;
+}
+
+.pengesah{
+    text-align: justify;
+    width: 80%;
+    margin-top: 5vh;
+}
+.pengesah .input{
+    margin-top: 14vh;
+}
+.pengesah .input .jabatan{
+    margin-top: 0.5vh;
+}
+.pengesah img{
+    margin-top: -2.2vh;
+}
+.pengesah textarea{
+    margin-top: -1.2vh;
+    width: 80%;
+    height: auto;
+    height: 4vh;
+    overflow-y: hidden;
+}
+.pengesah .ketua-peneliti{
+    margin-top: 0.5vh;
+}
+.tembusan {
+    width: 80%;
+    text-align: justify;
+    padding-left: 2vh;
+    margin-top: 0vh;
+}
+.tembusan b {
+    font-weight: 600;
+    font-size: 1.8vh;
+    text-align: justify;
+}
+.list-tembusan p {
+    display: none; /* Sembunyikan semua form */
+}
+button {
+    margin-top: 10px;
+    padding: 7px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #218838;
+}
+.tembusan .list-tembusan textarea{
+    width: 80%;
+    height: auto;
+    height: 3vh;
+    overflow-y: hidden;
+}
+.list-tembusan{
+    margin-left: 2vh;
+    margin-top: 2vh;
+}
+
+/* Popup container */
+.popup {
+    display: none; /* Awalnya popup tidak tampil */
+    position: fixed;
+    z-index: 9999; /* Supaya di atas elemen lainnya */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Latar belakang transparan */
+    justify-content: center; /* Pusatkan secara horizontal */
+    align-items: center; /* Pusatkan secara vertikal */
+    display: none; /* Flexbox untuk memudahkan pemusatan */
+}
+
+
+/* Konten popup */
+.popup-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Tombol dalam popup */
+#close-popup {
+    margin-top: 10px;
+    padding: 5px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#close-popup:hover {
+    background-color: #218838;
+}
+
+/* Sembunyikan semua form dari awal */
+.list-tembusan p {
+    display: none;
+}
+
+
+
+
+footer {
+    margin-top: 1vh;
+    width: 100%; /* Agar footer memenuhi lebar halaman */
+}
+footer img{
+    width: 80%;
+}
+
+.download button{
+    padding: 18px 8px;
+}
+/* Styling for the Lampiran Section */
+.lampiran {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.lampiran label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #343a40;
+}
+
+.lampiran input[type="file"] {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #495057;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 300px;
+}
+
+.lampiran input[type="file"]::-webkit-file-upload-button {
+    color: #ffffff;
+    background-color: #28a745;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lampiran input[type="file"]::-webkit-file-upload-button:hover {
+    background-color: #218838;
+}

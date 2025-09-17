@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container-fluid {
+    padding: 40px 60px;
+}
+
+h5, h6 {
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+}
+
+h5 {
+    font-size: 20px;
+}
+
+h6 {
+    font-size: 16px;
+    color: green;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+#invitation-preview {
+    border: 1px solid #ddd;
+    padding: 20px;
+    background-color: white;
+    height: 100%;
+}
+
+#invitation-preview p {
+    line-height: 1.5;
+}
+
+#invitation-preview h5 {
+    margin-top: 10px;
+    color: #ffb100; /* Yellow color for the university name */
+}
+
+#invitation-preview h6 {
+    color: green; /* Green color for the faculty name */
+}
+
+#invitation-preview .text-right {
+    margin-top: 20px;
+}
+
+.suggestions-list {
+    display: none;
+    border: 1px solid #ccc;
+    max-height: 150px;
+    overflow-y: auto;
+    background-color: #fff;
+    position: absolute;
+    z-index: 1000;
+    width: 100%;
+}
+
+.suggestion-item {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.suggestion-item:hover {
+    background-color: #f0f0f0;
+}
+#previewSurat {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.row {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.col-md-6 {
+    flex: 1;
+}

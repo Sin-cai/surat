@@ -1,0 +1,28 @@
+
+.headline {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    padding: 20px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.headline::before, .headline::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 5px;
+    background-color: #e44151;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.headline::before {
+    left: calc(50% - 60px);
+}
+
+.headline::after {
+    right: calc(50% - 60px);
+}

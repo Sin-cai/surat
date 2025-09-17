@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <title>MELON - Managed Electronic Letter Organization Network</title>
+
+    <link rel="shortcut icon" href="../../img/Logo UNUYO.png">
+    <title>MELON - Managed Electronic Letter Organization Netrowk</title>
+
+    <link rel="stylesheet" href="../../css/navbar.css">
+    <link rel="stylesheet" href="../../css/option-keluar.css">
+    <link rel="stylesheet" href="../../css/opsi-keluar.css">
+</head>
+
+<body>
+
+    <!-- Navbar Top (Desktop Links) -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-top">
+        <div class="container-fluid">
+            <!-- Icon -->
+            <a class="navbar-brand" href="index.html">
+                <img src="../../img/logo putih unuy-wide.png" alt="Icon">
+            </a>
+            <!-- Links -->
+             <div class="link">
+                <ul>
+                    <li>
+                        <a class="nav-link" href="#">
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link active" href="keluar.html">
+                            Surat Keluar
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="masuk.html">
+                            Surat Masuk
+                        </a>
+                    </li>
+                </ul>
+             </div>
+        </div>
+    </nav>
+
+    <!-- Navbar Bottom (Mobile Links) -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-bottom d-lg-none">
+        <div class="container-fluid">
+            <ul class="navbar-nav w-100 d-flex justify-content-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="dashboard"> 
+                        <i class="bi bi-house"></i><br>
+                        Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pilih">
+                        <i class="bi bi-file-earmark-arrow-up-fill"></i><br>
+                        Surat Keluar
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="milih">
+                        <i class="bi bi-file-earmark-arrow-down"></i> <br>
+                        Surat Masuk
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- History Section -->
+    <div class="container">
+        <div class="history-section">
+            <h4>History:</h4>
+            <a href="{{ route('masuk_tugas.create') }}">
+                <button class="btn btn-primary"><i class="bi bi-plus-lg"></i> Add New Surat</button>
+            </a>
+        </div>
+    
+        <div class="row mt-4">
+            @foreach ($surats as $surat)
+            <div class="col-md-3 mb-4">
+                <div class="card shadow-sm p-3 mb-5 bg-white rounded text-center">
+                    <h5>{{ $surat->judul }}</h5>
+                    <p>Ketua Peneliti : {{ $surat->Ketua_peneliti }}</p>
+                    <p>Tanggal : {{ $surat->tanggal_acara }}</p>
+                    <p>Tempat : {{ $surat->tempat }}</p>
+                    <p><strong>Pengesah :</strong> {{ $surat->pengesah }}</p>
+                    <a href="{{ public_path('storage/' . $surat->file_surat) }}" target="_blank" class="btn btn-info mt-2">View File</a>
+                    <a href="{{ route('surat.edit', $surat->id) }}" class="btn btn-warning mt-2">Edit</a>
+                    <form action="{{ route('masuk_tugas.destroy', $surat->id) }}" method="POST" style="display:inline;">
+                        @csrf
+                        @method('DELETE')
+                        <button type="submit" class="btn btn-danger mt-2">Delete</button>
+                    </form>
+                </div>
+            </div>
+            @endforeach
+        </div>
+    </div>
+    

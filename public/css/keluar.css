@@ -1,0 +1,21 @@
+K.custom-container {
+    border: 3px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    margin-bottom: 20px;
+    min-height: 200px;
+    position: relative;
+}
+
+.tab-title {
+    position: absolute;
+    top: -20px;
+    left: 10px;
+    background-color: #f8f9fa;
+    padding: 0 10px;
+    border-radius: 5px 5px 0 0;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    font-weight: bold;
+}
